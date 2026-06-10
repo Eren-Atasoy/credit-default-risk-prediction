@@ -1,3 +1,17 @@
-.claude
+# Claude Code
+.claude/
 CLAUDE.md
+
+# Dataset (raw & processed)
 home-credit-default-risk/
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python scripts (temp/helper files)
+*.py
+
+# OS
+.DS_Store
+Thumbs.db
